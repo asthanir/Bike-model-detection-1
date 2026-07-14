@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venv312/
+
+# Model files
+*.h5
+*.pkl
+
+# PyInstaller files
+build/
+dist/
+*.exe
+
+# VS Code
+.vscode/
+
+# Output files
+Outputs/
+Heatmaps/
+
+# Temporary files
+*.log
